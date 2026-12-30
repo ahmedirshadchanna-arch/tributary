@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Tributary",
+  "version": "0.2.0",
+  "description": "Sends downloads and video streams to the Tributary desktop app.",
+  "permissions": ["downloads", "cookies", "webRequest", "storage", "tabs", "contextMenus", "alarms"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "content_scripts": [{ "matches": ["<all_urls>"], "js": ["video.js"], "all_frames": true }],
+  "action": { "default_popup": "popup.html", "default_icon": { "32": "icons/32.png" } },
+  "icons": { "32": "icons/32.png", "128": "icons/128.png" },
+  "minimum_chrome_version": "116"
+}

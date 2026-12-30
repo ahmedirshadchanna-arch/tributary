@@ -1,0 +1,5 @@
+Tributary ships these programs unchanged, each under its own licence:
+
+ffmpeg and ffprobe (gyan.dev full build), GPL v3. Source: https://ffmpeg.org and https://www.gyan.dev/ffmpeg/builds/
+yt-dlp, Unlicense; its Windows binary includes GPL v3+ components. Source: https://github.com/yt-dlp/yt-dlp
+Node.js, MIT and bundled third-party licences. Source: https://github.com/nodejs/node

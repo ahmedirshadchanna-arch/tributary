@@ -1,0 +1,29 @@
+{
+  "build": {
+    "beforeBuildCommand": ""
+  },
+  "bundle": {
+    "resources": {
+      "../installer/stage/yt-dlp.exe": "yt-dlp.exe",
+      "../installer/stage/ffmpeg.exe": "ffmpeg.exe",
+      "../installer/stage/ffprobe.exe": "ffprobe.exe",
+      "../installer/stage/node.exe": "node.exe",
+      "../installer/stage/extension/manifest.json": "extension/manifest.json",
+      "../installer/stage/extension/background.js": "extension/background.js",
+      "../installer/stage/extension/match.js": "extension/match.js",
+      "../installer/stage/extension/video.js": "extension/video.js",
+      "../installer/stage/extension/popup.html": "extension/popup.html",
+      "../installer/stage/extension/popup.css": "extension/popup.css",
+      "../installer/stage/extension/popup.js": "extension/popup.js",
+      "../installer/stage/extension/icons/32.png": "extension/icons/32.png",
+      "../installer/stage/extension/icons/128.png": "extension/icons/128.png",
+      "../installer/THIRD-PARTY.txt": "THIRD-PARTY.txt"
+    },
+    "windows": {
+      "nsis": {
+        "installerHooks": "../installer/hooks.nsh",
+        "installMode": "currentUser"
+      }
+    }
+  }
+}

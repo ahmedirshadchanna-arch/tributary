@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Tributary</title>
+<link rel="stylesheet" href="popup.css" />
+<p id="status" role="status">Checking the app</p>
+<form id="pair" hidden>
+  <label for="token">Pairing code, from Settings in the app</label>
+  <div><input id="token" autocomplete="off" required /><button>Connect</button></div>
+</form>
+<h2>Found on this page</h2>
+<ul id="found"></ul>
+<button id="page" class="wide">Download this page's video</button>
+<label class="check"><input type="checkbox" id="videoButton" /> Show a download button on videos</label>
+<label class="check"><input type="checkbox" id="capture" /> Send browser downloads to Tributary</label>
+<label class="check"><input type="checkbox" id="autoRefresh" /> Reopen source pages to renew expired links</label>
+<script type="module" src="popup.js"></script>

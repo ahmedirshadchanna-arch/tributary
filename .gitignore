@@ -1,0 +1,8 @@
+target/
+node_modules/
+ui/dist/
+bin/*.exe
+src-tauri/gen/
+extension/pairing.json
+installer/stage/
+Tributary-Setup.exe
