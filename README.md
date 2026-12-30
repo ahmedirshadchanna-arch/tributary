@@ -66,3 +66,11 @@ window with each connection, then **Download complete**. Either prompt can be tu
 
     cargo test -p tributary-engine
     node --test (run inside extension/)
+
+## Download
+
+Get the Windows installer from [Releases](https://github.com/ahmedirshadchanna-arch/tributary/releases/latest). It is not code-signed, so Windows may warn you before it runs.
+
+## Licence
+
+MIT: see LICENSE. The installer also contains ffmpeg, yt-dlp and Node.js under their own licences: see installer/THIRD-PARTY.txt.
