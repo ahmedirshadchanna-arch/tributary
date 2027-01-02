@@ -4,9 +4,11 @@ A desktop download manager for Windows. It splits a file into pieces, fetches th
 connections (optionally through your own proxies) and resumes where it stopped, even after the
 link has expired.
 
+**Download:** get the Windows installer from [Releases](https://github.com/muhammadirshad-dev/tributary/releases/latest). It is not code-signed, so Windows may warn you before it runs.
+
 ## Run it
 
-Install with `Tributary-Setup.exe` (per user, no admin rights), or run the built program directly:
+Run `Tributary-Setup.exe` from the download above (it installs per user, no admin rights). If you build from source, run the program directly:
 
     .\target\release\tributary.exe
 
@@ -66,10 +68,6 @@ window with each connection, then **Download complete**. Either prompt can be tu
 
     cargo test -p tributary-engine
     node --test (run inside extension/)
-
-## Download
-
-Get the Windows installer from [Releases](https://github.com/muhammadirshad-dev/tributary/releases/latest). It is not code-signed, so Windows may warn you before it runs.
 
 ## Licence
 
